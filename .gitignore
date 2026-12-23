@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dados pessoais / gerados na sua maquina (nao versionar)
+# notas pessoais do usuario (memoria.py)
+memoria_pessoal.md
+memoria_pessoal.md.tmp
+# catalogo dos apps instalados, gerado por Get-StartApps (recriado sozinho)
+apps_instalados.json
+# contagem de apps mais abertos (recriado sozinho)
+apps_uso.json
+
+# Resultados dos benchmarks (os numeros relevantes estao em benchmarks/RESULTADOS.md)
+benchmarks/*.json
+
+# Editor / SO
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,37 @@
+# Jarvis - dependencias Python (testado com Python 3.11 no Windows 11)
+#
+# Instalacao (a rede aqui intercepta HTTPS, entao use o truststore do Windows):
+#   py -3.11 -m venv .venv            (ou %USERPROFILE%\venvs\jarvis, fora do OneDrive; o iniciar.bat acha os dois)
+#   .venv\Scripts\python.exe -m pip install --use-feature=truststore -r requirements.txt
+# (sem proxy/antivirus interceptando HTTPS, um "pip install -r requirements.txt" normal funciona)
+
+# STT
+faster-whisper>=1.1
+# CUDA para o faster-whisper (evita instalar o CUDA Toolkit inteiro)
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
+
+# Wake word + VAD
+openwakeword>=0.6
+webrtcvad-wheels>=2.0.14
+
+# Audio
+sounddevice>=0.4.6
+numpy
+scipy
+
+# TTS
+edge-tts>=6.1
+pygame>=2.5
+
+# Cerebro / interface
+requests>=2.31
+rich>=13
+keyboard>=0.13
+truststore>=0.9
+
+# Ferramentas (fase 2)
+pycaw
+pyautogui
+psutil
+ddgs
